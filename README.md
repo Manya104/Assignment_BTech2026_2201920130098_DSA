@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2408-number-of-people-aware-of-a-secret](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/2408-number-of-people-aware-of-a-secret) |
 | [3336-water-bottles-ii](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3336-water-bottles-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3790-fruits-into-baskets-ii](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3790-fruits-into-baskets-ii) |
 ## Ordered Set
 |  |
@@ -514,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3462-vowels-game-in-a-string](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3462-vowels-game-in-a-string) |
 | [3479-count-the-number-of-substrings-with-dominant-ones](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3479-count-the-number-of-substrings-with-dominant-ones) |
 | [3493-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3493-maximum-number-of-operations-to-move-ones-to-the-end) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3797-design-spreadsheet](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3797-design-spreadsheet) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 ## Stack
@@ -528,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1628-count-submatrices-with-all-ones](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/1628-count-submatrices-with-all-ones) |
 | [1633-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/1633-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/2307-replace-non-coprime-numbers-in-array) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 ## Monotonic Stack
 |  |
