@@ -586,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0707-design-linked-list](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/0707-design-linked-list) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [2023-design-movie-rental-system](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/2023-design-movie-rental-system) |
 | [2169-simple-bank-system](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/2169-simple-bank-system) |
@@ -659,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/0328-odd-even-linked-list) |
+| [0707-design-linked-list](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/0707-design-linked-list) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 ## Combinatorics
 |  |
