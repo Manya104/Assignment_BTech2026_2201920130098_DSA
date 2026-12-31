@@ -687,6 +687,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/Manya104/Assignment_BTech2026_2201920130098_DSA/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Shortest Path
